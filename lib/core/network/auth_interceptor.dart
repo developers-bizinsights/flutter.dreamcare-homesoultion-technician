@@ -1,6 +1,6 @@
 import 'package:dio/dio.dart';
-import 'package:dream_care_technician/core/network/secureStorage/token_response.dart';
-import 'package:dream_care_technician/core/network/secureStorage/token_storage.dart';
+import 'package:biz_homecare_technician/core/network/secureStorage/token_response.dart';
+import 'package:biz_homecare_technician/core/network/secureStorage/token_storage.dart';
 import '../../utils/session_manager.dart';
 import '../navigation_service/navigation_service.dart';
 import 'api_exception.dart';

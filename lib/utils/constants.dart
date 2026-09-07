@@ -1,11 +1,23 @@
 import 'package:flutter/material.dart';
 
-const imageBaseURL = "https://developmentapi.biz-insights.com/dreamcare-home";
-const baseURL = "https://developmentapi.biz-insights.com/dreamcare-home/";
+/// Live Biz Care
+const imageBaseURL = "https://developmentapi.biz-insights.com/biz-homecare";
+
+/// Live Biz Care
+const baseURL = "https://developmentapi.biz-insights.com/biz-homecare/";
+
+/** Live Dream Care */
+// const baseURL = "https://developmentapi.biz-insights.com/dreamcare-home/";
+
+/** Live Dream Care */
+// const imageBaseURL = "https://developmentapi.biz-insights.com/dreamcare-home";
+
+/** Local */
 // const baseURL = "https://zqdfm4lz-3018.inc1.devtunnels.ms/dreamcare-home/";
 
 /// image's
 const splashLogo = 'assets/splash_logo.png';
+const bizSplashLogo = 'assets/biz_splash_logo.jpeg';
 const icHome = 'assets/ic_home.svg';
 const icBooking = 'assets/ic_booking.svg';
 const icAccount = 'assets/ic_account.svg';

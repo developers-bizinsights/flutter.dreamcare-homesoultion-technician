@@ -1,5 +1,5 @@
-import 'package:dream_care_technician/utils/common_image_loader.dart';
-import 'package:dream_care_technician/utils/constants.dart';
+import 'package:biz_homecare_technician/utils/common_image_loader.dart';
+import 'package:biz_homecare_technician/utils/constants.dart';
 import 'package:flutter/material.dart';
 
 import '../../l10n/app_localizations.dart';

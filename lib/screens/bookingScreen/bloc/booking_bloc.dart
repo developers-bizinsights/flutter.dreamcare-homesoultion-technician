@@ -1,5 +1,5 @@
-import 'package:dream_care_technician/screens/bookingScreen/model/booking_gst_model.dart';
-import 'package:dream_care_technician/screens/bookingScreen/model/common_response_model.dart';
+import 'package:biz_homecare_technician/screens/bookingScreen/model/booking_gst_model.dart';
+import 'package:biz_homecare_technician/screens/bookingScreen/model/common_response_model.dart';
 import 'package:equatable/equatable.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import '../../../core/network/api_client.dart';

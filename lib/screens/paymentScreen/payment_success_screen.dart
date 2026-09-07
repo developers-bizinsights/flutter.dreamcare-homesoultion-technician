@@ -1,9 +1,9 @@
-import 'package:dream_care_technician/screens/bookingScreen/booking_screen.dart';
-import 'package:dream_care_technician/screens/bookingScreen/model/booking_gst_model.dart';
-import 'package:dream_care_technician/screens/paymentScreen/model/create_invoice_model.dart';
-import 'package:dream_care_technician/utils/common_image_loader.dart';
-import 'package:dream_care_technician/utils/constants.dart';
-import 'package:dream_care_technician/utils/utils.dart';
+import 'package:biz_homecare_technician/screens/bookingScreen/booking_screen.dart';
+import 'package:biz_homecare_technician/screens/bookingScreen/model/booking_gst_model.dart';
+import 'package:biz_homecare_technician/screens/paymentScreen/model/create_invoice_model.dart';
+import 'package:biz_homecare_technician/utils/common_image_loader.dart';
+import 'package:biz_homecare_technician/utils/constants.dart';
+import 'package:biz_homecare_technician/utils/utils.dart';
 import 'package:flutter/material.dart';
 
 import '../../utils/AppTextStyles.dart';

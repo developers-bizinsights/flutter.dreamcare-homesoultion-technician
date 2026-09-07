@@ -1,5 +1,6 @@
 import 'dart:convert';
 import 'dart:typed_data';
+import 'package:biz_homecare_technician/utils/AppPrefs.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 import 'package:cached_network_image/cached_network_image.dart';
@@ -11,6 +12,7 @@ class CommonImageLoader extends StatelessWidget {
   final BoxFit fit;
   final Color? color;
   final Widget? placeholder;
+  final VoidCallback? onLoadCompleted;
 
   const CommonImageLoader({
     super.key,
@@ -20,13 +22,38 @@ class CommonImageLoader extends StatelessWidget {
     this.fit = BoxFit.cover,
     this.color,
     this.placeholder,
+    this.onLoadCompleted,
   });
 
-  Widget get _defaultPlaceholder =>
-      const Center(child: CircularProgressIndicator());
+  Widget get _defaultPlaceholder {
+    final splashLogoUrl = AppPrefs().splashLogoUrl;
+    if (splashLogoUrl != null && splashLogoUrl.isNotEmpty && imageSource != splashLogoUrl) {
+      return CommonImageLoader(
+        imageSource: splashLogoUrl,
+        height: height,
+        width: width,
+        fit: fit,
+      );
+    }
+    return const Center(child: CircularProgressIndicator());
+  }
 
-  Widget get _errorWidget =>
-      Icon(Icons.error, color: color ?? Colors.grey, size: width != null && height != null ? (width! < height! ? width! * 0.5 : height! * 0.5) : 24.0);
+  Widget get _errorWidget {
+    final splashLogoUrl = AppPrefs().splashLogoUrl;
+    if (splashLogoUrl != null && splashLogoUrl.isNotEmpty && imageSource != splashLogoUrl) {
+      return CommonImageLoader(
+        imageSource: splashLogoUrl,
+        height: height,
+        width: width,
+        fit: fit,
+      );
+    }
+    return Icon(Icons.error,
+        color: color ?? Colors.grey,
+        size: width != null && height != null
+            ? (width! < height! ? width! * 0.5 : height! * 0.5)
+            : 24.0);
+  }
 
   // Helper method to detect if the image source is a Base64 string
   bool get _isBase64Image {
@@ -107,8 +134,12 @@ class CommonImageLoader extends StatelessWidget {
             fit: fit,
             colorFilter:
                 color != null ? ColorFilter.mode(color!, BlendMode.srcIn) : null,
-            placeholderBuilder: (BuildContext context) =>
-                placeholder ?? _defaultPlaceholder,
+            placeholderBuilder: (BuildContext context) {
+              if (onLoadCompleted != null) {
+                WidgetsBinding.instance.addPostFrameCallback((_) => onLoadCompleted!());
+              }
+              return placeholder ?? _defaultPlaceholder;
+            },
           );
         } else {
           // Raster image in Base64 (PNG, JPG, etc.)
@@ -119,6 +150,12 @@ class CommonImageLoader extends StatelessWidget {
             fit: fit,
             color: color,
             colorBlendMode: color != null ? BlendMode.srcIn : null,
+            frameBuilder: (context, child, frame, wasSynchronouslyLoaded) {
+              if (frame != null && onLoadCompleted != null) {
+                WidgetsBinding.instance.addPostFrameCallback((_) => onLoadCompleted!());
+              }
+              return child;
+            },
             errorBuilder: (context, error, stackTrace) => _errorWidget,
           );
         }
@@ -142,8 +179,12 @@ class CommonImageLoader extends StatelessWidget {
           fit: fit,
           colorFilter:
               color != null ? ColorFilter.mode(color!, BlendMode.srcIn) : null,
-          placeholderBuilder: (BuildContext context) =>
-              placeholder ?? _defaultPlaceholder,
+          placeholderBuilder: (BuildContext context) {
+            if (onLoadCompleted != null) {
+              WidgetsBinding.instance.addPostFrameCallback((_) => onLoadCompleted!());
+            }
+            return placeholder ?? _defaultPlaceholder;
+          },
         );
       } else {
         // Asset SVG
@@ -154,8 +195,12 @@ class CommonImageLoader extends StatelessWidget {
           fit: fit,
           colorFilter:
               color != null ? ColorFilter.mode(color!, BlendMode.srcIn) : null,
-          placeholderBuilder: (BuildContext context) =>
-              placeholder ?? _defaultPlaceholder,
+          placeholderBuilder: (BuildContext context) {
+            if (onLoadCompleted != null) {
+              WidgetsBinding.instance.addPostFrameCallback((_) => onLoadCompleted!());
+            }
+            return placeholder ?? _defaultPlaceholder;
+          },
         );
       }
     } else {
@@ -168,6 +213,19 @@ class CommonImageLoader extends StatelessWidget {
           fit: fit,
           color: color, // For tinting raster images
           colorBlendMode: color != null ? BlendMode.srcIn : null,
+          imageBuilder: (context, imageProvider) {
+            if (onLoadCompleted != null) {
+              WidgetsBinding.instance.addPostFrameCallback((_) => onLoadCompleted!());
+            }
+            return Image(
+              image: imageProvider,
+              width: width,
+              height: height,
+              fit: fit,
+              color: color,
+              colorBlendMode: color != null ? BlendMode.srcIn : null,
+            );
+          },
           placeholder: (context, url) => placeholder ?? _defaultPlaceholder,
           errorWidget: (context, url, error) => _errorWidget,
         );
@@ -180,6 +238,12 @@ class CommonImageLoader extends StatelessWidget {
           fit: fit,
           color: color, // For tinting raster images
           colorBlendMode: color != null ? BlendMode.srcIn : null,
+          frameBuilder: (context, child, frame, wasSynchronouslyLoaded) {
+            if (frame != null && onLoadCompleted != null) {
+              WidgetsBinding.instance.addPostFrameCallback((_) => onLoadCompleted!());
+            }
+            return child;
+          },
           errorBuilder: (context, error, stackTrace) {
             // You might want to log the error or show a specific UI
             // For now, it shows the same generic error icon

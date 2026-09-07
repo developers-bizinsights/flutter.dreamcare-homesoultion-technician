@@ -1,4 +1,4 @@
-name: dream_care_technician
+name: biz_homecare_technician
 description: "A new Flutter project."
 # The following line prevents the package from being accidentally published to
 # pub.dev using `flutter pub publish`. This is preferred for private packages.
@@ -104,7 +104,7 @@ dev_dependencies:
 flutter_launcher_icons:
   android: true
   ios: true
-  image_path: "assets/app_icon.png"
+  image_path: "assets/biz_app_icon.jpeg"
   min_sdk_android: 21
   remove_alpha_ios: true
 

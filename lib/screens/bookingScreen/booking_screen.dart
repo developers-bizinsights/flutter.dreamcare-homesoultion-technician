@@ -1,6 +1,6 @@
-import 'package:dream_care_technician/screens/accountScreen/account_screen.dart';
-import 'package:dream_care_technician/screens/bookingScreen/booking_review_screen.dart';
-import 'package:dream_care_technician/utils/session_manager.dart';
+import 'package:biz_homecare_technician/screens/accountScreen/account_screen.dart';
+import 'package:biz_homecare_technician/screens/bookingScreen/booking_review_screen.dart';
+import 'package:biz_homecare_technician/utils/session_manager.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import '../../l10n/app_localizations.dart';

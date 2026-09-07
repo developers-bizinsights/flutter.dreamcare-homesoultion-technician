@@ -1,9 +1,9 @@
-import 'package:dream_care_technician/screens/authentication/bloc/auth_bloc.dart';
-import 'package:dream_care_technician/screens/authentication/forgot_password_screen.dart';
-import 'package:dream_care_technician/screens/bookingScreen/booking_screen.dart';
-import 'package:dream_care_technician/utils/common_widgets.dart';
-import 'package:dream_care_technician/utils/utils.dart';
-import 'package:dream_care_technician/utils/widgets.dart';
+import 'package:biz_homecare_technician/screens/authentication/bloc/auth_bloc.dart';
+import 'package:biz_homecare_technician/screens/authentication/forgot_password_screen.dart';
+import 'package:biz_homecare_technician/screens/bookingScreen/booking_screen.dart';
+import 'package:biz_homecare_technician/utils/common_widgets.dart';
+import 'package:biz_homecare_technician/utils/utils.dart';
+import 'package:biz_homecare_technician/utils/widgets.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import '../../utils/AppTextStyles.dart';

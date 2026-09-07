@@ -1,7 +1,7 @@
-import 'package:dream_care_technician/core/network/api_client.dart';
-import 'package:dream_care_technician/screens/bookingScreen/model/common_response_model.dart';
-import 'package:dream_care_technician/screens/paymentScreen/bloc/payment_state.dart';
-import 'package:dream_care_technician/screens/paymentScreen/model/create_invoice_model.dart';
+import 'package:biz_homecare_technician/core/network/api_client.dart';
+import 'package:biz_homecare_technician/screens/bookingScreen/model/common_response_model.dart';
+import 'package:biz_homecare_technician/screens/paymentScreen/bloc/payment_state.dart';
+import 'package:biz_homecare_technician/screens/paymentScreen/model/create_invoice_model.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import '../../../core/network/api_result.dart';
 import '../../../utils/common_widgets.dart';

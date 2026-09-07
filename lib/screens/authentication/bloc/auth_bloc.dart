@@ -1,5 +1,5 @@
-import 'package:dream_care_technician/core/network/api_client.dart';
-import 'package:dream_care_technician/screens/authentication/bloc/model/LoginModel.dart';
+import 'package:biz_homecare_technician/core/network/api_client.dart';
+import 'package:biz_homecare_technician/screens/authentication/bloc/model/LoginModel.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 import '../../../core/network/api_result.dart';

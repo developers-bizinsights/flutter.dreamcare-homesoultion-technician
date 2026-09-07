@@ -1,6 +1,6 @@
 import 'dart:convert';
 import 'package:dio/dio.dart';
-import 'package:dream_care_technician/screens/paymentScreen/model/create_invoice_model.dart';
+import 'package:biz_homecare_technician/screens/paymentScreen/model/create_invoice_model.dart';
 import 'package:flutter/foundation.dart';
 
 class PaymentRepository {
@@ -18,7 +18,7 @@ class PaymentRepository {
         "https://api.razorpay.com/v1/payments/qr_codes",
         data: {
           "type": "upi_qr",
-          "name": "Dream Care",
+          "name": "Biz Home Care",
           "description": "Service Payment",
           "usage": "single_use",
           "fixed_amount": true,

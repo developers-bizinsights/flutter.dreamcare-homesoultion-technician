@@ -1,8 +1,8 @@
 import 'dart:async';
 
-import 'package:dream_care_technician/screens/bookingScreen/bloc/booking_bloc.dart';
-import 'package:dream_care_technician/screens/bookingScreen/model/booking_list_model.dart';
-import 'package:dream_care_technician/utils/utils.dart';
+import 'package:biz_homecare_technician/screens/bookingScreen/bloc/booking_bloc.dart';
+import 'package:biz_homecare_technician/screens/bookingScreen/model/booking_list_model.dart';
+import 'package:biz_homecare_technician/utils/utils.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';

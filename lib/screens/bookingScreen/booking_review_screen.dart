@@ -1,5 +1,5 @@
-import 'package:dream_care_technician/screens/bookingScreen/model/booking_list_model.dart';
-import 'package:dream_care_technician/screens/paymentScreen/collect_payment_screen.dart';
+import 'package:biz_homecare_technician/screens/bookingScreen/model/booking_list_model.dart';
+import 'package:biz_homecare_technician/screens/paymentScreen/collect_payment_screen.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:intl/intl.dart';

@@ -1,4 +1,4 @@
-import 'package:dream_care_technician/screens/paymentScreen/model/amount_item.dart';
+import 'package:biz_homecare_technician/screens/paymentScreen/model/amount_item.dart';
 import 'package:equatable/equatable.dart';
 
 import '../model/create_invoice_model.dart';

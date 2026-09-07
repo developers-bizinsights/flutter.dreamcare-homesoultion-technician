@@ -1,11 +1,11 @@
 
-import 'package:dream_care_technician/screens/accountScreen/bloc/account_bloc.dart';
-import 'package:dream_care_technician/screens/bookingScreen/bloc/booking_bloc.dart';
-import 'package:dream_care_technician/screens/splash/splash_screen.dart';
-import 'package:dream_care_technician/utils/AppPrefs.dart';
-import 'package:dream_care_technician/utils/provider/AppCubit.dart';
-import 'package:dream_care_technician/utils/provider/AppState.dart';
-import 'package:dream_care_technician/utils/session_manager.dart';
+import 'package:biz_homecare_technician/screens/accountScreen/bloc/account_bloc.dart';
+import 'package:biz_homecare_technician/screens/bookingScreen/bloc/booking_bloc.dart';
+import 'package:biz_homecare_technician/screens/splash/splash_screen.dart';
+import 'package:biz_homecare_technician/utils/AppPrefs.dart';
+import 'package:biz_homecare_technician/utils/provider/AppCubit.dart';
+import 'package:biz_homecare_technician/utils/provider/AppState.dart';
+import 'package:biz_homecare_technician/utils/session_manager.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
@@ -50,7 +50,7 @@ class _MyAppState extends State<MyApp> {
 
           return MaterialApp(
             debugShowCheckedModeBanner: false,
-            title: 'Dream Care',
+            title: 'Biz Homecare',
             navigatorKey: NavigationService.navigatorKey,
             locale: state.locale,
             supportedLocales: AppLocalizations.supportedLocales ,

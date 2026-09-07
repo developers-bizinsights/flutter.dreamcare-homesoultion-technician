@@ -1,8 +1,8 @@
-import 'package:dream_care_technician/utils/AppTextStyles.dart';
-import 'package:dream_care_technician/utils/commonWidgets/common_text_field.dart';
-import 'package:dream_care_technician/utils/common_image_loader.dart';
-import 'package:dream_care_technician/utils/constants.dart';
-import 'package:dream_care_technician/utils/widgets.dart';
+import 'package:biz_homecare_technician/utils/AppTextStyles.dart';
+import 'package:biz_homecare_technician/utils/commonWidgets/common_text_field.dart';
+import 'package:biz_homecare_technician/utils/common_image_loader.dart';
+import 'package:biz_homecare_technician/utils/constants.dart';
+import 'package:biz_homecare_technician/utils/widgets.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
